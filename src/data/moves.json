@@ -1,0 +1,423 @@
+[
+  {
+    "id": "arm-drag",
+    "name": "Arm Drag",
+    "category": "Takedowns",
+    "position": "Standing / open guard",
+    "description": "Cross-grip the opponent's wrist and tricep, then drag their arm across their centerline to steal an angle. Opens up the legs and the back simultaneously.",
+    "leadsInto": ["single-leg-takedown", "body-lock-takedown"],
+    "fighters": [
+      { "name": "Marcelo Garcia", "note": "Built an entire standing and seated game around the arm drag." },
+      { "name": "Mikey Musumeci", "note": "Uses arm drags from seated guard to attack the legs." }
+    ],
+    "footage": [
+      {
+        "label": "Arm drag entries breakdown",
+        "event": "ADCC",
+        "year": 2011,
+        "timestamp": "2:40",
+        "youtubeId": null,
+        "searchQuery": "Marcelo Garcia arm drag ADCC"
+      }
+    ]
+  },
+  {
+    "id": "single-leg-takedown",
+    "name": "Single Leg Takedown",
+    "category": "Takedowns",
+    "position": "Standing",
+    "description": "Penetrate on one leg, lock the knee to your chest, and finish by running the pipe or lifting to the outside. The highest-percentage entry into a passing position in gi competition.",
+    "leadsInto": ["knee-slice-pass", "body-lock-pass"],
+    "fighters": [
+      { "name": "Leandro Lo", "note": "Famous for chaining the single leg directly into a pass without stopping." },
+      { "name": "Marcelo Garcia", "note": "Single leg off the arm drag, finishing to the outside." }
+    ],
+    "footage": [
+      {
+        "label": "Single leg into immediate pass",
+        "event": "IBJJF World Championship",
+        "year": 2017,
+        "timestamp": "4:12",
+        "youtubeId": null,
+        "searchQuery": "Leandro Lo single leg takedown IBJJF Worlds"
+      }
+    ]
+  },
+  {
+    "id": "double-leg-takedown",
+    "name": "Double Leg Takedown",
+    "category": "Takedowns",
+    "position": "Standing",
+    "description": "Drop level, penetrate between the opponent's feet, and drive through the hips with both legs captured. Requires committed level change to beat the sprawl.",
+    "leadsInto": ["knee-slice-pass", "over-under-pass"],
+    "fighters": [
+      { "name": "Rodolfo Vieira", "note": "Explosive double leg used to set up pressure passing." },
+      { "name": "Marcus \"Buchecha\" Almeida", "note": "Blast double against standing guard players." }
+    ],
+    "footage": [
+      {
+        "label": "Blast double into top pressure",
+        "event": "IBJJF World Championship",
+        "year": 2013,
+        "timestamp": "1:55",
+        "youtubeId": null,
+        "searchQuery": "Rodolfo Vieira double leg takedown Worlds"
+      }
+    ]
+  },
+  {
+    "id": "body-lock-takedown",
+    "name": "Body Lock Takedown",
+    "category": "Takedowns",
+    "position": "Standing, closed body lock",
+    "description": "Close the hands around the opponent's waist below their arms, break their posture, and walk them down by attacking the far hip. Keeps you connected all the way to the pass.",
+    "leadsInto": ["body-lock-pass", "leg-drag"],
+    "fighters": [
+      { "name": "Gordon Ryan", "note": "Body lock is his primary no-gi takedown, chained into the body lock pass." },
+      { "name": "Nicholas Meregali", "note": "Uses the body lock in gi to skip the guard entirely." }
+    ],
+    "footage": [
+      {
+        "label": "Body lock to back exposure",
+        "event": "ADCC",
+        "year": 2022,
+        "timestamp": "6:30",
+        "youtubeId": null,
+        "searchQuery": "Gordon Ryan body lock takedown ADCC 2022"
+      }
+    ]
+  },
+
+  {
+    "id": "knee-slice-pass",
+    "name": "Knee Slice Pass",
+    "category": "Guard Passes",
+    "position": "Half guard / open guard, top",
+    "description": "Slice the near knee across the opponent's thigh while pinning their far shoulder with a cross-face or underhook. Pressure-based and very hard to recompose against.",
+    "leadsInto": ["mounted-armbar", "kimura-from-side-control"],
+    "fighters": [
+      { "name": "Lucas Lepri", "note": "Considered the benchmark for knee slice mechanics and pressure." },
+      { "name": "Nicholas Meregali", "note": "Knee slice with a deep cross-collar grip to kill the recompose." }
+    ],
+    "footage": [
+      {
+        "label": "Knee slice pressure passing sequence",
+        "event": "IBJJF World Championship",
+        "year": 2018,
+        "timestamp": "3:20",
+        "youtubeId": null,
+        "searchQuery": "Lucas Lepri knee slice pass Worlds"
+      }
+    ]
+  },
+  {
+    "id": "body-lock-pass",
+    "name": "Body Lock Pass",
+    "category": "Guard Passes",
+    "position": "Open guard, top",
+    "description": "Lock the hands around the opponent's hips, flatten them, and slide your hips around their legs. Removes the frames guard retention depends on.",
+    "leadsInto": ["rear-naked-choke", "mounted-armbar"],
+    "fighters": [
+      { "name": "Gordon Ryan", "note": "Systematized the body lock pass as a no-gi passing system." },
+      { "name": "Xande Ribeiro", "note": "Heavy body lock variation with a strong cross-face." }
+    ],
+    "footage": [
+      {
+        "label": "Body lock pass to mount",
+        "event": "ADCC",
+        "year": 2019,
+        "timestamp": "8:05",
+        "youtubeId": null,
+        "searchQuery": "Gordon Ryan body lock pass ADCC 2019"
+      }
+    ]
+  },
+  {
+    "id": "leg-drag",
+    "name": "Leg Drag",
+    "category": "Guard Passes",
+    "position": "Open guard, top",
+    "description": "Drag the opponent's near leg across your body and pin it to the mat while stepping to the outside. Their hips are misaligned, which exposes the back.",
+    "leadsInto": ["rear-naked-choke", "cross-collar-choke"],
+    "fighters": [
+      { "name": "Leandro Lo", "note": "Leg drag as the connective tissue between takedown and back take." },
+      { "name": "Rafael Mendes", "note": "Leg drag from the outside off failed berimbolo entries." }
+    ],
+    "footage": [
+      {
+        "label": "Leg drag to back take",
+        "event": "IBJJF World Championship",
+        "year": 2015,
+        "timestamp": "5:44",
+        "youtubeId": null,
+        "searchQuery": "Leandro Lo leg drag back take"
+      }
+    ]
+  },
+  {
+    "id": "torreando-pass",
+    "name": "Torreando Pass",
+    "category": "Guard Passes",
+    "position": "Open guard, top, standing",
+    "description": "Grip both pant legs at the knees, steer the opponent's hips to one side, and run around their guard. Speed and grip control over pressure.",
+    "leadsInto": ["cross-collar-choke", "kimura-from-side-control"],
+    "fighters": [
+      { "name": "Rodolfo Vieira", "note": "Torreando into a heavy side control was his signature pass." },
+      { "name": "Michael Langhi", "note": "Precise torreando footwork against seated guards." }
+    ],
+    "footage": [
+      {
+        "label": "Torreando into side control",
+        "event": "IBJJF World Championship",
+        "year": 2012,
+        "timestamp": "2:10",
+        "youtubeId": null,
+        "searchQuery": "Rodolfo Vieira torreando pass Worlds"
+      }
+    ]
+  },
+  {
+    "id": "over-under-pass",
+    "name": "Over-Under Pass",
+    "category": "Guard Passes",
+    "position": "Open guard, top",
+    "description": "One arm over the near leg, one arm under the far leg, then stack and walk to the far hip. Slow, heavy, and extremely difficult to reverse.",
+    "leadsInto": ["kimura-from-side-control"],
+    "fighters": [
+      { "name": "Bernardo Faria", "note": "Won multiple world titles almost exclusively with the over-under." },
+      { "name": "Xande Ribeiro", "note": "Over-under with stacking pressure into side control." }
+    ],
+    "footage": [
+      {
+        "label": "Over-under stacking pass",
+        "event": "IBJJF World Championship",
+        "year": 2015,
+        "timestamp": "7:15",
+        "youtubeId": null,
+        "searchQuery": "Bernardo Faria over under pass Worlds"
+      }
+    ]
+  },
+
+  {
+    "id": "mounted-armbar",
+    "name": "Mounted Armbar",
+    "category": "Submissions",
+    "position": "Mount",
+    "description": "Isolate one arm, trap the head-side elbow, and swing the leg over to break the elbow joint. The classic finish once mount is established.",
+    "leadsInto": [],
+    "fighters": [
+      { "name": "Roger Gracie", "note": "Mount to armbar with near-perfect fundamentals at black belt worlds." },
+      { "name": "Ronda Rousey", "note": "Armbar finishes translated from judo into MMA." }
+    ],
+    "footage": [
+      {
+        "label": "Mount to armbar finish",
+        "event": "IBJJF World Championship",
+        "year": 2009,
+        "timestamp": "6:02",
+        "youtubeId": null,
+        "searchQuery": "Roger Gracie mounted armbar Worlds"
+      }
+    ]
+  },
+  {
+    "id": "rear-naked-choke",
+    "name": "Rear Naked Choke",
+    "category": "Submissions",
+    "position": "Back control",
+    "description": "From back control with seatbelt and hooks, feed one arm under the chin and close the strangle with the free hand. No grips required, which makes it the highest-percentage finish in the sport.",
+    "leadsInto": [],
+    "fighters": [
+      { "name": "Marcelo Garcia", "note": "Back attacks and RNC against much larger opponents." },
+      { "name": "Gordon Ryan", "note": "Back control system ending in RNC or strangle variations." }
+    ],
+    "footage": [
+      {
+        "label": "Back take to RNC",
+        "event": "ADCC",
+        "year": 2011,
+        "timestamp": "9:20",
+        "youtubeId": null,
+        "searchQuery": "Marcelo Garcia rear naked choke ADCC"
+      }
+    ]
+  },
+  {
+    "id": "cross-collar-choke",
+    "name": "Cross Collar Choke",
+    "category": "Submissions",
+    "position": "Mount / closed guard",
+    "description": "Deep cross grips inside both collars, elbows driven down, expanding the chest to close the strangle. Works from both top and bottom in the gi.",
+    "leadsInto": [],
+    "fighters": [
+      { "name": "Roger Gracie", "note": "Mount plus cross collar choke was his most-used finishing pair." },
+      { "name": "Nicholas Meregali", "note": "Cross collar attacks from top and from closed guard." }
+    ],
+    "footage": [
+      {
+        "label": "Cross collar choke from mount",
+        "event": "IBJJF World Championship",
+        "year": 2010,
+        "timestamp": "5:31",
+        "youtubeId": null,
+        "searchQuery": "Roger Gracie cross collar choke mount"
+      }
+    ]
+  },
+  {
+    "id": "kimura-from-side-control",
+    "name": "Kimura",
+    "category": "Submissions",
+    "position": "Side control",
+    "description": "Figure-four the opponent's wrist and shoulder, then rotate the forearm behind their back to attack the shoulder joint. Doubles as a control position and a submission.",
+    "leadsInto": ["mounted-armbar"],
+    "fighters": [
+      { "name": "Braulio Estima", "note": "Kimura trap system from side control and half guard." },
+      { "name": "Gordon Ryan", "note": "Uses the kimura grip as a control to force mount." }
+    ],
+    "footage": [
+      {
+        "label": "Kimura trap to mount",
+        "event": "ADCC",
+        "year": 2009,
+        "timestamp": "3:48",
+        "youtubeId": null,
+        "searchQuery": "Braulio Estima kimura side control ADCC"
+      }
+    ]
+  },
+  {
+    "id": "triangle-choke",
+    "name": "Triangle Choke",
+    "category": "Submissions",
+    "position": "Closed guard",
+    "description": "Trap the head and one arm between your legs, lock the figure-four, and cut the angle to close the strangle on both carotids.",
+    "leadsInto": ["omoplata"],
+    "fighters": [
+      { "name": "Rafael Mendes", "note": "Triangle attacks off the collar-and-sleeve and berimbolo scrambles." },
+      { "name": "Ryan Hall", "note": "Built an entire inverted guard system around the triangle." }
+    ],
+    "footage": [
+      {
+        "label": "Triangle from closed guard",
+        "event": "IBJJF World Championship",
+        "year": 2013,
+        "timestamp": "4:55",
+        "youtubeId": null,
+        "searchQuery": "Rafael Mendes triangle choke Worlds"
+      }
+    ]
+  },
+  {
+    "id": "omoplata",
+    "name": "Omoplata",
+    "category": "Submissions",
+    "position": "Closed guard / open guard",
+    "description": "Trap the opponent's arm with your leg over their shoulder and rotate to attack the shoulder. Most often used to force a roll that puts you on top rather than for the finish.",
+    "leadsInto": ["knee-slice-pass"],
+    "fighters": [
+      { "name": "Clark Gracie", "note": "Best-known omoplata specialist in modern gi competition." },
+      { "name": "Rafael Mendes", "note": "Omoplata as a sweep to establish a passing position." }
+    ],
+    "footage": [
+      {
+        "label": "Omoplata sweep to top",
+        "event": "IBJJF World Championship",
+        "year": 2013,
+        "timestamp": "2:26",
+        "youtubeId": null,
+        "searchQuery": "Clark Gracie omoplata Worlds"
+      }
+    ]
+  },
+
+  {
+    "id": "scissor-sweep",
+    "name": "Scissor Sweep",
+    "category": "Sweeps",
+    "position": "Closed guard, bottom",
+    "description": "Shin across the opponent's stomach, collar and sleeve grips, then scissor the legs to tip them over the shoulder. The first sweep most people learn and still competition-viable.",
+    "leadsInto": ["cross-collar-choke", "mounted-armbar"],
+    "fighters": [
+      { "name": "Roger Gracie", "note": "Fundamental closed guard sweeps into his mount game." },
+      { "name": "Michael Langhi", "note": "Classic closed guard scissor and knee-push combinations." }
+    ],
+    "footage": [
+      {
+        "label": "Scissor sweep to mount",
+        "event": "IBJJF World Championship",
+        "year": 2011,
+        "timestamp": "3:05",
+        "youtubeId": null,
+        "searchQuery": "Michael Langhi closed guard scissor sweep"
+      }
+    ]
+  },
+  {
+    "id": "hip-bump-sweep",
+    "name": "Hip Bump Sweep",
+    "category": "Sweeps",
+    "position": "Closed guard, bottom",
+    "description": "Sit up onto one elbow, bump the opponent's hip with yours while controlling the tricep, and roll them over your own leg. Chains directly with the kimura when they post.",
+    "leadsInto": ["kimura-from-side-control"],
+    "fighters": [
+      { "name": "Braulio Estima", "note": "Hip bump to kimura trap as a single connected sequence." },
+      { "name": "Marcelo Garcia", "note": "Sit-up sweep mechanics from closed and butterfly guard." }
+    ],
+    "footage": [
+      {
+        "label": "Hip bump to kimura chain",
+        "event": "ADCC",
+        "year": 2009,
+        "timestamp": "5:12",
+        "youtubeId": null,
+        "searchQuery": "Braulio Estima hip bump sweep kimura"
+      }
+    ]
+  },
+  {
+    "id": "butterfly-hook-sweep",
+    "name": "Butterfly Hook Sweep",
+    "category": "Sweeps",
+    "position": "Butterfly guard, bottom",
+    "description": "Both hooks inside the opponent's thighs with an underhook, then elevate one side while falling to the other. Elevation comes from the hook, not from strength.",
+    "leadsInto": ["knee-slice-pass", "over-under-pass"],
+    "fighters": [
+      { "name": "Marcelo Garcia", "note": "Defined the modern butterfly guard with underhook and arm drag entries." },
+      { "name": "Nicky Ryan", "note": "No-gi butterfly elevation into leg entanglements and passing." }
+    ],
+    "footage": [
+      {
+        "label": "Butterfly elevation to top",
+        "event": "ADCC",
+        "year": 2011,
+        "timestamp": "1:32",
+        "youtubeId": null,
+        "searchQuery": "Marcelo Garcia butterfly sweep ADCC"
+      }
+    ]
+  },
+  {
+    "id": "tripod-sweep",
+    "name": "Tripod Sweep",
+    "category": "Sweeps",
+    "position": "Open guard, bottom",
+    "description": "Foot on the hip, other hand behind the opponent's heel, and push-pull to break their base backwards. Lands you sitting up and already facing their legs.",
+    "leadsInto": ["torreando-pass", "leg-drag"],
+    "fighters": [
+      { "name": "Rafael Mendes", "note": "Tripod and sickle combinations from de la Riva and open guard." },
+      { "name": "Mikey Musumeci", "note": "Uses tripod entries to force standing opponents to the mat." }
+    ],
+    "footage": [
+      {
+        "label": "Tripod sweep to passing position",
+        "event": "IBJJF World Championship",
+        "year": 2014,
+        "timestamp": "2:48",
+        "youtubeId": null,
+        "searchQuery": "Rafael Mendes tripod sweep Worlds"
+      }
+    ]
+  }
+]
