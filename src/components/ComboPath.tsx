@@ -1,6 +1,7 @@
 import Link from "next/link";
 
-import { categoryStyles, type Move } from "@/lib/moves";
+import { categoryStyles } from "@/lib/categories";
+import type { Move } from "@/lib/moves";
 
 /**
  * Renders a combo chain as a horizontal sequence of linked pills:

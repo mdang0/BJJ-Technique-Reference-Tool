@@ -1,4 +1,4 @@
-import { categoryStyles, type Category } from "@/lib/moves";
+import { categoryStyles, type Category } from "@/lib/categories";
 
 export function CategoryBadge({
   category,

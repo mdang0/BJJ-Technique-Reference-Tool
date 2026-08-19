@@ -1,11 +1,6 @@
 import { ComboPath } from "@/components/ComboPath";
-import { MoveCard } from "@/components/MoveCard";
-import {
-  buildComboPath,
-  categoryStyles,
-  getAllMoves,
-  getMovesByCategory,
-} from "@/lib/moves";
+import { TechniqueSearch } from "@/components/TechniqueSearch";
+import { buildComboPath, getAllMoves, getMovesByCategory } from "@/lib/moves";
 
 /** Chain shown in the header as an example of how combos read. */
 const FEATURED_COMBO_START = "single-leg-takedown";
@@ -44,33 +39,7 @@ export default function HomePage() {
         )}
       </section>
 
-      {groups.map(({ category, moves }) => {
-        const slug = category.toLowerCase().replace(/\s+/g, "-");
-
-        return (
-        <section key={category} aria-labelledby={`category-${slug}`}>
-          <div className="flex items-baseline gap-3 border-b border-slate-200 pb-2">
-            <h2
-              id={`category-${slug}`}
-              className={`text-xl font-semibold tracking-tight ${categoryStyles[category].heading}`}
-            >
-              {category}
-            </h2>
-            <span className="text-sm text-slate-400">
-              {moves.length} {moves.length === 1 ? "technique" : "techniques"}
-            </span>
-          </div>
-
-          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {moves.map((move) => (
-              <li key={move.id}>
-                <MoveCard move={move} />
-              </li>
-            ))}
-          </ul>
-        </section>
-        );
-      })}
+      <TechniqueSearch groups={groups} />
     </div>
   );
 }

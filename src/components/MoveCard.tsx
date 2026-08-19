@@ -1,13 +1,14 @@
 import Link from "next/link";
 
 import { CategoryBadge } from "@/components/CategoryBadge";
-import { categoryStyles, type Move } from "@/lib/moves";
+import { categoryStyles } from "@/lib/categories";
+import type { MoveSummary } from "@/lib/moves";
 
 export function MoveCard({
   move,
   showCategory = false,
 }: {
-  move: Move;
+  move: MoveSummary;
   /** Home page groups by category already, so the badge is redundant there. */
   showCategory?: boolean;
 }) {

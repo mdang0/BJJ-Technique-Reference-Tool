@@ -1,14 +1,16 @@
+/**
+ * Server-side data access for the technique library.
+ *
+ * This module imports `moves.json`, so importing any *runtime value* from it
+ * inside a `"use client"` component would ship the entire dataset to the
+ * browser. Client components should import from `@/lib/categories` (styling)
+ * and `@/lib/search` (matching) instead. Type-only imports from here are fine —
+ * TypeScript erases them.
+ */
 import rawMoves from "@/data/moves.json";
+import { CATEGORIES, type Category } from "@/lib/categories";
 
-/** Display order for the home page. Also the source of truth for valid categories. */
-export const CATEGORIES = [
-  "Takedowns",
-  "Guard Passes",
-  "Submissions",
-  "Sweeps",
-] as const;
-
-export type Category = (typeof CATEGORIES)[number];
+export type { Category };
 
 export interface Fighter {
   name: string;
@@ -38,9 +40,20 @@ export interface Move {
   footage: Footage[];
 }
 
+/**
+ * A move without its `footage`, which only the detail page renders. Grids and
+ * search results take this shape so the client payload stays lean — a full
+ * `Move` is assignable to it, so server-side callers need no conversion.
+ */
+export type MoveSummary = Omit<Move, "footage">;
+
 const moves = rawMoves as unknown as Move[];
 
 const byId = new Map(moves.map((move) => [move.id, move]));
+
+function toSummary({ footage, ...rest }: Move): MoveSummary {
+  return rest;
+}
 
 export function getAllMoves(): Move[] {
   return moves;
@@ -54,10 +67,13 @@ export function getMoveById(id: string): Move | undefined {
  * Groups every move under its category, in CATEGORIES order. Categories with no
  * moves are dropped so the home page never renders an empty section.
  */
-export function getMovesByCategory(): { category: Category; moves: Move[] }[] {
+export function getMovesByCategory(): {
+  category: Category;
+  moves: MoveSummary[];
+}[] {
   return CATEGORIES.map((category) => ({
     category,
-    moves: moves.filter((move) => move.category === category),
+    moves: moves.filter((move) => move.category === category).map(toSummary),
   })).filter((group) => group.moves.length > 0);
 }
 
@@ -118,37 +134,3 @@ export function timestampToSeconds(timestamp: string): number {
 
   return parts.reduce((total, part) => total * 60 + part, 0);
 }
-
-/**
- * Per-category Tailwind classes. Written out as complete literals so the JIT
- * compiler can see them — do not build these strings dynamically.
- */
-export const categoryStyles: Record<
-  Category,
-  { badge: string; card: string; dot: string; heading: string }
-> = {
-  Takedowns: {
-    badge: "bg-amber-100 text-amber-800 ring-amber-200",
-    card: "hover:border-amber-300 hover:shadow-amber-100",
-    dot: "bg-amber-500",
-    heading: "text-amber-700",
-  },
-  "Guard Passes": {
-    badge: "bg-sky-100 text-sky-800 ring-sky-200",
-    card: "hover:border-sky-300 hover:shadow-sky-100",
-    dot: "bg-sky-500",
-    heading: "text-sky-700",
-  },
-  Submissions: {
-    badge: "bg-rose-100 text-rose-800 ring-rose-200",
-    card: "hover:border-rose-300 hover:shadow-rose-100",
-    dot: "bg-rose-500",
-    heading: "text-rose-700",
-  },
-  Sweeps: {
-    badge: "bg-emerald-100 text-emerald-800 ring-emerald-200",
-    card: "hover:border-emerald-300 hover:shadow-emerald-100",
-    dot: "bg-emerald-500",
-    heading: "text-emerald-700",
-  },
-};

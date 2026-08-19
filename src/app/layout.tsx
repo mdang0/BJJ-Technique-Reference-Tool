@@ -20,7 +20,7 @@ export default function RootLayout({
         <header className="border-b border-slate-200 bg-white">
           <div className="mx-auto max-w-5xl px-4 py-4 sm:px-6">
             <Link href="/" className="font-semibold tracking-tight">
-              Jiu-Jitsu Technique Reference
+              Brazilian Jiu-Jitsu Technique Reference Tool
             </Link>
           </div>
         </header>
